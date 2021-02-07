@@ -1,4 +1,4 @@
-Starting out
+# Starting out
 
 On the "Cosplays" screen, you can add your cosplays based on the Character and Series. Afterwards, they will end up in a list that can be filtered by name.
 Currently, there isn't a way to delete cosplays once they have been created. There is no limit to the amount of cosplays you can create.
